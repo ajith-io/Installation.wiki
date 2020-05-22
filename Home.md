@@ -2,7 +2,7 @@
 This page will guide you to the installation and setup of Environment for various projects.
 source:-https://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/
 
-note (###)- codes
+
 
 Create virtual environments for python with conda
 
@@ -11,15 +11,13 @@ How to set up a virtual environments using conda for the Anaconda Python distrib
 A virtual environment is a named, isolated, working copy of Python that that maintains its own files, directories, and paths so that you can work with specific versions of libraries or Python itself without affecting other Python projects. Virtual environments make it easy to cleanly separate different projects and avoid problems with different dependencies and version requirement across components. The conda command is the preferred interface for managing installations and virtual environments with the Anaconda Python distribution. If you have a vanilla Python installation or other Python distribution see virtualenv
 
 Outline
-# Check conda is installed and available
-# Update conda if necessary
-# Create a virtual environment
-# Activate a virtual environment
-# Install additional python packages
-# Deactivate a virtual environment
-# Delete a virtual environment
-# Jargon
-# link to PATH,
+### # Check conda is installed and available
+### # Update conda if necessary
+### # Create a virtual environment
+### # Activate a virtual environment
+### # Install additional python packages
+### # Deactivate a virtual environment
+### # Delete a virtual environment
 
 Requirements
 Anaconda Python distribution installed and accessible
@@ -62,4 +60,6 @@ To end a session in the current environment, enter the following. There is no ne
 To delete a conda environment, enter the following, where yourenvname is the name of the environment you wish to delete.
 
 ### conda remove -n yourenvname -all
- 
+
+
+contact me at - ajith.v9710@gmail.com
