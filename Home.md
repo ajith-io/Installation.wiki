@@ -59,7 +59,7 @@ To end a session in the current environment, enter the following. There is no ne
 6. Delete a no longer needed virtual environment
 To delete a conda environment, enter the following, where yourenvname is the name of the environment you wish to delete.
 
-### conda remove -n yourenvname -all
+### conda env remove -n ENV_NAME
 
 
 contact me at - ajith.v9710@gmail.com
